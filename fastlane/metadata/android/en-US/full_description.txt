@@ -1,0 +1,12 @@
+Monokey is a minimalist dot-matrix Android keyboard (IME) built with zero network permissions. Every dictionary lookup, clipboard entry, snippet, macro, and visual theme runs 100% offline.
+
+Features:
+- Zero internet permission (only VIBRATE for key haptics)
+- 115,000+ word uncensored offline SymSpellKt (.fdic) dictionary with QWERTY spatial ranking, missed-space splitting, and local N-grams (disabled in password fields and Incognito mode)
+- 120Hz flicker-free architecture with locked layer heights across QWERTY, Symbols, Trackpad, Clipboard, Snippets, Scratchpad, and Macros
+- Gboard-style progressive swipe-backspace with live word highlighting, single-step newlines, slide-right cancel, and 4-second restore chip
+- High-capacity editable clipboard with 8,000-character chunked pasting, link tracker cleaner, and optional 60-second ephemeral OTP expiry
+- Selection-aware transform strip (UPPER, lower, Title, code, quote, wrap, strip spaces)
+- Tab-stop snippets ($1, $2) with NEXT jump chip, inline math and unit evaluator, latching hardware CTRL chords, and 2D cursor trackpad
+- Offline .mkey modding engine (custom layouts, themes, fonts, sound packs, macros, per-app auto-mod rules) plus a visual STUDIO sandbox and full profile backup/restore
+- 5-tab companion app (HOME, VAULT, MODS, TUNING, STUDIO) with local 7-day typing stats

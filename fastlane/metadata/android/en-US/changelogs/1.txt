@@ -1,0 +1,5 @@
+- Initial public release of Monokey
+- Zero-lift locked layer heights and 120Hz draw-phase key animations
+- Gboard-style progressive swipe-backspace with live selection and restore chip
+- Offline .mkey modding engine, 5 built-in presets, per-app auto-mod rules, and STUDIO sandbox
+- Selection transform strip, $1/$2 tab-stop snippets, latching CTRL chords, and 60s ephemeral OTP clipboard expiry
